@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+<title>Campus Directory Kiosk</title>
+</head>
+<body>
+<header>
+  <div class="logo">i</div>
+  <div><h1>Campus Directory</h1><p>Find a teacher. Find the way.</p></div>
+  <div class="clock" id="clock"></div>
+</header>
+
+<main>
+  <section class="panel" aria-label="Teacher search">
+    <h2>Search teacher</h2>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="Type a teacher’s name…" autocomplete="off" aria-label="Teacher name">
+    </div>
+    <ul class="sugg" id="sugg"></ul>
+    <div id="result"><p class="empty">Select a teacher to see their schedule and rooms.</p></div>
+  </section>
+
+  <section class="panel" aria-label="Map">
+    <div class="maphead">
+      <h2 id="maptitle">Floor map</h2>
+      <div class="tabs" id="tabs"></div>
+    </div>
+    <div class="mapbox"><svg class="map" id="map" viewBox="0 0 800 300" role="img" aria-label="Floor plan"></svg></div>
+    <div class="legend">
+      <span><i style="background: #8c5e47"></i>You are here (kiosk)</span>
+      <span><i style="background:var(--route)"></i>Destination and route</span>
+      <span><i style="background:#8c5e47"></i>Stairs</span>
+    </div>
+    <div class="dir" id="dir" hidden></div>
+  </section>
+</main>
+
+<script src="map.js">
+/* ============ DATA — replace with your own database or API ============ */
+
+</script>
+</body>
+</html>
