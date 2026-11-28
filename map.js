@@ -5,7 +5,24 @@ const TEACHERS = [
     ["Wednesday","1st Sub","10:00","11:30","Statistics","Gr 11-STEM","203","2nd Sub","10:00","11:30","Statistics","Gr 11-STEM","203"],
     ["Thursday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203", "2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"],
     ["Friday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203","2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"]]},
-  
+  {name:"Mrs. Mervic M. Mandap",dept:"SHS",sched:[
+    ["Monday","1st Sub","6:00","8:30","PR2","Gr 12-Stratos","303","2nd Sub","8:30","10:30","Entrep","Gr 12-Stratos","303"],
+    ["Tuesday","1st Sub","6:00","8:30","PR2","Gr 12-Stratos","303","2nd Sub","8:30","10:30","Entrep","Gr 12-Stratos","303"],
+    ["Wednesday","1st Sub","10:00","11:30","Statistics","Gr 11-STEM","203","2nd Sub","10:00","11:30","Statistics","Gr 11-STEM","203"],
+    ["Thursday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203", "2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"],
+    ["Friday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203","2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"]]},
+  {name:"Mrs. Mervic M. Mandap",dept:"SHS",sched:[
+    ["Monday","1st Sub","6:00","8:30","PR2","Gr 12-Stratos","303","2nd Sub","8:30","10:30","Entrep","Gr 12-Stratos","303"],
+    ["Tuesday","1st Sub","6:00","8:30","PR2","Gr 12-Stratos","303","2nd Sub","8:30","10:30","Entrep","Gr 12-Stratos","303"],
+    ["Wednesday","1st Sub","10:00","11:30","Statistics","Gr 11-STEM","203","2nd Sub","10:00","11:30","Statistics","Gr 11-STEM","203"],
+    ["Thursday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203", "2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"],
+    ["Friday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203","2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"]]},
+  {name:"Mrs. Mervic M. Mandap",dept:"SHS",sched:[
+    ["Monday","1st Sub","6:00","8:30","PR2","Gr 12-Stratos","303","2nd Sub","8:30","10:30","Entrep","Gr 12-Stratos","303"],
+    ["Tuesday","1st Sub","6:00","8:30","PR2","Gr 12-Stratos","303","2nd Sub","8:30","10:30","Entrep","Gr 12-Stratos","303"],
+    ["Wednesday","1st Sub","10:00","11:30","Statistics","Gr 11-STEM","203","2nd Sub","10:00","11:30","Statistics","Gr 11-STEM","203"],
+    ["Thursday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203", "2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"],
+    ["Friday","1st Sub","1:00","2:30","Calculus","Gr 12-STEM","203","2nd Sub","1:00","2:30","Calculus","Gr 12-STEM","203"]]},
 ];
 
 /* ============ MAP MODEL (two floors, kiosk at the top of the stairs) ============ */
